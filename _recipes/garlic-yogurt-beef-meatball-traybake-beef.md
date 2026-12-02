@@ -4,7 +4,7 @@ protein_source: beef
 time_min: 40
 portions: 2
 air_fryer: "190°C, 15 min, shaking halfway; cook the potatoes first, then add the meatballs for the last 10 min"
-saved: false
+saved: true
 first_suggested: 2026-11-30
 kcal: 658
 protein_g: 69

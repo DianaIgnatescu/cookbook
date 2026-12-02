@@ -3,7 +3,7 @@ title: "Creamy Lemon Chicken Pasta"
 protein_source: chicken
 time_min: 30
 portions: 2
-saved: false
+saved: true
 first_suggested: 2026-11-30
 kcal: 736
 protein_g: 82
