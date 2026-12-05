@@ -1,0 +1,42 @@
+{
+ "week": "2026-W50",
+ "start": "2026-12-07",
+ "generated": "2026-12-05",
+ "nights": [
+  {
+   "day": "Monday",
+   "date": "2026-12-07",
+   "recipe": "garlic-yogurt-beef-meatball-traybake-beef",
+   "kind": "cook",
+   "source": "favourite"
+  },
+  {
+   "day": "Tuesday",
+   "date": "2026-12-08",
+   "recipe": "garlic-yogurt-beef-meatball-traybake-beef",
+   "kind": "leftover",
+   "source": "favourite"
+  },
+  {
+   "day": "Wednesday",
+   "date": "2026-12-09",
+   "recipe": "pesto-mozzarella-chicken-sweet-potato-wedges-chicken",
+   "kind": "cook",
+   "source": "new"
+  },
+  {
+   "day": "Thursday",
+   "date": "2026-12-10",
+   "recipe": "cheesy-turkey-tomato-pasta-bake-turkey",
+   "kind": "cook",
+   "source": "new"
+  },
+  {
+   "day": "Friday",
+   "date": "2026-12-11",
+   "recipe": "cheesy-turkey-tomato-pasta-bake-turkey",
+   "kind": "leftover",
+   "source": "new"
+  }
+ ]
+}

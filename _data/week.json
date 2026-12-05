@@ -1,40 +1,40 @@
 {
- "week": "2026-W49",
- "start": "2026-11-30",
- "generated": "2026-11-28",
+ "week": "2026-W50",
+ "start": "2026-12-07",
+ "generated": "2026-12-05",
  "nights": [
   {
    "day": "Monday",
-   "date": "2026-11-30",
-   "recipe": "creamy-lemon-cottage-cheese-pasta-chicken",
+   "date": "2026-12-07",
+   "recipe": "garlic-yogurt-beef-meatball-traybake-beef",
    "kind": "cook",
-   "source": "new"
+   "source": "favourite"
   },
   {
    "day": "Tuesday",
-   "date": "2026-12-01",
-   "recipe": "creamy-lemon-cottage-cheese-pasta-chicken",
+   "date": "2026-12-08",
+   "recipe": "garlic-yogurt-beef-meatball-traybake-beef",
    "kind": "leftover",
-   "source": "new"
+   "source": "favourite"
   },
   {
    "day": "Wednesday",
-   "date": "2026-12-02",
-   "recipe": "baked-feta-eggs-white-beans-ham-egg",
+   "date": "2026-12-09",
+   "recipe": "pesto-mozzarella-chicken-sweet-potato-wedges-chicken",
    "kind": "cook",
    "source": "new"
   },
   {
    "day": "Thursday",
-   "date": "2026-12-03",
-   "recipe": "garlic-yogurt-beef-meatball-traybake-beef",
+   "date": "2026-12-10",
+   "recipe": "cheesy-turkey-tomato-pasta-bake-turkey",
    "kind": "cook",
    "source": "new"
   },
   {
    "day": "Friday",
-   "date": "2026-12-04",
-   "recipe": "garlic-yogurt-beef-meatball-traybake-beef",
+   "date": "2026-12-11",
+   "recipe": "cheesy-turkey-tomato-pasta-bake-turkey",
    "kind": "leftover",
    "source": "new"
   }
